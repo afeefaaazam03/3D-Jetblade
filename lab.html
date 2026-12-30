@@ -35,7 +35,7 @@ button:hover{background:rgba(255,255,255,.14)}button[aria-pressed=true]{backgrou
 <body>
 <div id="fail" style="display:none;position:fixed;inset:0;z-index:50;background:#0b1020;color:#e6ebf5;padding:24px;overflow:auto"><div style="max-width:760px;margin:6vh auto;text-align:center">
 <h2 style="margin:0 0 8px">The interactive 3D view could not start in this browser</h2><p id="failwhy" style="color:#9aa6bd"></p>
-<img src="img/vr/spin_cad6_1005_21.gif" alt="Recorded rotation of a blade: true dent and method result" style="max-width:100%;border-radius:12px">
+<img src="img/vr/spin_test2_0083_3.gif" alt="Recorded rotation of a blade: true dent and method result" style="max-width:100%;border-radius:12px">
 <p style="color:#9aa6bd;font-size:13px">Enable hardware acceleration (Chrome: Settings → System → “Use graphics acceleration when available”) and reload, or see the <a style="color:#8fb6ff" href="visual_results.html">results dashboard</a>.</p></div></div>
 <script>(function(){var ok=false;try{var c=document.createElement('canvas');ok=!!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){}
 window.__fail=function(w){document.getElementById('failwhy').textContent=w;document.getElementById('fail').style.display='block';};
@@ -68,8 +68,8 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
 
 const PICK = [
-  ['cad6_1005_21', 'Dent found (new design)'], ['test2_0083_3', 'Dent found (Rotor37)'], ['test2_0067_1', 'Stain: nothing reported'],
-  ['test2_0092_5', 'Hidden dent: abstains'], ['test2_0074_1', 'False alarm'], ['cad6_1006_67', 'Depth too shallow'], ['test2_0075_5', 'Missed dent']];
+  ['test2_0083_3', 'Dent found (Rotor37)'], ['test2_0067_1', 'Stain: nothing reported'],
+  ['test2_0092_5', 'Hidden dent: abstains'], ['test2_0074_1', 'False alarm'], ['test2_0075_5', 'Missed dent']];
 const STEPS = [
   ['1 · The healthy CAD model', c => `We know exactly what this blade should look like: its CAD design${c.group === 'Rotor37' ? ' (a NASA Rotor 37 compressor blade)' : ' (' + c.group.toLowerCase() + ')'}. Everything that follows is compared against it.`],
   ['2 · Two calibrated photos', c => `Two cameras at known positions photograph the blade. Capture: ${c.capture === 'nominal' ? 'no camera or lighting change' : c.title.split(', ')[1]}. These two images are all the method sees.`],
