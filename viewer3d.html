@@ -37,7 +37,7 @@ label{font-size:.85rem;color:var(--muted)}input[type=range]{width:100%}
 <p style="color:#9aa6bd;font-size:13px">Above: a recording of the same view. To use the interactive version, enable hardware acceleration (Chrome: Settings → System → “Use graphics acceleration when available”) and reload, or try another browser.</p></div></div>
 <script>
 (function(){var ok=false;try{var c=document.createElement('canvas');ok=!!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){}
-window.__fail=function(why){var f=document.getElementById('fail');if(!f)return;document.getElementById('failwhy').textContent=why;document.getElementById('failgif').src='img/vr/spin_cad6_1005_21.gif';f.style.display='block';};
+window.__fail=function(why){var f=document.getElementById('fail');if(!f)return;document.getElementById('failwhy').textContent=why;document.getElementById('failgif').src='img/vr/spin_test2_0083_3.gif';f.style.display='block';};
 if(!ok)addEventListener('DOMContentLoaded',function(){__fail('3D graphics (WebGL) are turned off or unavailable.');});
 addEventListener('error',function(e){if(!window.__started)__fail('A script failed to load: '+(e.message||e.filename||'unknown error'));},true);
 setTimeout(function(){if(!window.__started)__fail('The 3D view did not start within 12 seconds.');},12000);})();
@@ -61,7 +61,7 @@ setTimeout(function(){if(!window.__started)__fail('The 3D view did not start wit
     <figure><img id="pan" alt="Result: true dent orange rings, model prediction blue"><figcaption>Result on the photo: <b style="color:#ff8c28">orange rings</b> = actual damage, <b style="color:#4f8cff">blue</b> = model prediction · healthy reference · difference</figcaption></figure>
   </div>
     <div><label>Depth colour (mm)</label><div class="legend"></div><div class="row muted"><span>0</span><span id="lmax">0.4</span></div></div>
-    <p class="muted">Rendered blades from the BladeDelta benchmark: Rotor37 blades from the second sealed test, and all six of your industrial blade designs (held-out where noted). Results are the model's real sealed-test outputs. <a href="try.html">2D demo</a> · <a href="results.html">all results</a></p>
+    <p class="muted">Rendered blades from the BladeDelta benchmark: public Rotor37 blades from the second sealed test. Results are the model's real sealed-test outputs. <a href="try.html">2D demo</a> · <a href="results.html">all results</a></p>
   </div>
 </div>
 <script type="module">
